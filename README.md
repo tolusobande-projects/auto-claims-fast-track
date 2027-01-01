@@ -7,8 +7,8 @@ All data is synthetic. No real claims, customers or insurers.
 Can simple auto claims be approved within 2 business days of the repair shop's estimate, paid within 1 business day of the shop's invoice, and leave customers happier?
 
 ## The files
-- Auto_claims_fast_track_2025_2026.xlsx: 30,000 synthetic claims, the patterns and the rules. Open Start here first.
-- Fast_track_vs_standard_comparison.xlsx: change the yellow cells to test the saving.
+- Auto claims data 2025-2026.xlsx: 30,000 synthetic claims, the patterns and the rules. Open Start here first.
+- Fast track vs Standard Comparison.xlsx: change the yellow cells to test the saving.
 - fasttrack.py: creates the synthetic claims, applies the nine rules and models the results.
 
 ## The triage web app
